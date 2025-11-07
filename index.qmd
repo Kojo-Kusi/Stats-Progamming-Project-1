@@ -1,0 +1,27 @@
+---
+title: "Welcome"
+---
+
+# 👋 Hi, I’m **Kojo S Kusi**
+
+I am a physician from Ghana with a interest in clinical trials and chronic disease epidemiologys. My long-term goal is to design and lead clinical trials focused on non-communicable diseases in Sub-Saharan Africa, especially in Ghana.
+
+---
+
+## 🌟 A Bit About Me
+
+Here’s something that brings me joy: The best salad I ever had. My uncle got it for me in Philly!
+
+![The best salad I ever had](fun_photo.jpg){width=400px fig-align="center"}
+
+
+---
+
+## ⚡ Fun Facts
+- I love Jesus.  
+- I’m into headphones, smartwatches, and telescopes (though I don’t own one yet!).  
+- My favorite paradoxes are the **Omnipotence paradox** and the **Sleeping Beauty paradox**.  
+- **Christopher Nolan** is my favorite director — held off watching *Oppenheimer* just to see it in IMAX.  
+- Huge **Liverpool/Steven Gerrard** fan ⚽ #YNWA!!  
+- I once wanted to become an **Astronomer**.  
+- **Tim Duncan** is the GOAT of basketball 🏀.
